@@ -33,13 +33,13 @@ Busco uma oportunidade de estágio em Engenharia de Software para aplicar conhec
 ## Conhecimentos Técnicos
 
 ### Linguagens de Programação
-- Python (Intermediário)
-- Java (Intermediário)
-- C# (Intermediário)
+- Python 
+- Java 
+- C# 
 - GIT e GitHub
 
 ### Banco de Dados
-- SQL (Intermediário)
+- SQL 
 
 ### Conceitos
 - Lógica de programação
@@ -79,18 +79,19 @@ https://drive.google.com/file/d/1Nb6kjWejWGrVmheR0ZHjq-a5j0adE9bG/view?usp=shari
 
 ## Idiomas
 
-### Inglês — Intermediário
+### Inglês — Avançado
+
+## Experiência Internacional
+
+### Programa de intercâmbio em Boston Massachusetts para imersão em língua inglesa
+
+- Duração: 1 mês
+
+📄 Certificado:  
+https://drive.google.com/file/d/1C8Q2aidZX_hvSZFY9bsEfl3tJuluFUUA/view?usp=sharing
 
 **Curso de Inglês Proficiency - Wizard**
 
 📄 Certificado:  
 https://drive.google.com/file/d/1iN9Tppe2jILBo5tx0j3TDAR-oy-zh_8b/view?usp=sharing
 
----
-
-## Experiência Internacional
-
-### Programa de intercâmbio para imersão em língua inglesa
-
-- Duração: 1 mês
-- Início: 27 de junho de 2026
