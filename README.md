@@ -36,7 +36,6 @@ Busco uma oportunidade de estágio em Engenharia de Software para aplicar conhec
 - Python 
 - Java 
 - C# 
-- GIT e GitHub
 
 ### Banco de Dados
 - SQL 
@@ -53,6 +52,7 @@ Busco uma oportunidade de estágio em Engenharia de Software para aplicar conhec
 - IntelliJ IDEA
 - Overleaf
 - PGAdmin
+- GIT e GitHub
 
 ---
 
